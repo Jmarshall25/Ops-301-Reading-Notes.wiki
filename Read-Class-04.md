@@ -6,7 +6,7 @@ Not attached
 
 * Which network mode would be best if you wanted to run a server on a VM that could be fully accessible from your physical local area network?
 
-NAT Metwork
+Bridged
 
 * What are the three options of promiscuous mode and what does each do?
 

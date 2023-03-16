@@ -11,7 +11,9 @@ NAT Metwork
 * What are the three options of promiscuous mode and what does each do?
 
 Deny. Any traffic that is not intended to the virtual network adapter of the VM is hidden from the VM. This option is set by default.
+
 Allow VMs. All traffic is hidden from the VM network adapter except the traffic transmitted to and from other VMs.
+
 Allow All. There are no restrictions in this mode. A VM network adapter can see all incoming and outgoing traffic.
 
 * What is Port Forwarding?

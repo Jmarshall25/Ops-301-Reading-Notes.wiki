@@ -16,7 +16,7 @@
 * The NAS sends authentication requests to the ACS server and the server takes the decision to allow the user to access the network resource or not according to the credentials provided by the user. 
 
 
-RADIUS
+# RADIUS
 
 
 1. What are the benefits of using RADIUS for authentication and authorization?
@@ -29,6 +29,14 @@ RADIUS
 
 3. Research: What encryption algorithms does RADIUS use?
 
-* 
+* The encryption mechanism is MD5 XORing with a shared secret.
 
+
+[AAA](https://www.geeksforgeeks.org/computer-network-aaa-authentication-authorization-and-accounting/)
+
+[RADIUS](https://wiki.freeradius.org/guide/Concepts)
+
+[What is RADIUS](https://www.techtarget.com/searchsecurity/definition/RADIUS)
+
+[RADIUS Encryption](https://docs.oracle.com/cd/E19957-01/805-6061/archi-19/index.html)
 

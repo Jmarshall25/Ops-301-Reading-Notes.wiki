@@ -15,3 +15,5 @@
 4. Are there any legal or ethical considerations when using network traffic mirroring?
 
 - If I apply what I learned from the reading I would say that if it goes undetectable then they may be an ethical concern. Listening in on traffic that you are not supposed to see is an integrity issue. 
+
+[SPAN vs TAP](https://accedian.com/blog/capture-network-traffic-span-vs-tap/)

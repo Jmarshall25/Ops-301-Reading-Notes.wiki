@@ -6,7 +6,7 @@
 
 2. What types of network devices can support network traffic mirroring?
 
-- Network cables, APS?
+- Routhers, switches, firewalls.
 
 3. How can network traffic mirroring be used for network security?
 
